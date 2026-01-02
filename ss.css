@@ -1,0 +1,126 @@
+
+/*      MOBILE FIRST CSS       */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #000;
+}
+
+/* HEADER */
+.header {
+    background-color: #034b6c;
+    padding: 20px;
+    text-align: center;
+}
+.header h1 {
+    color: #fff;
+}
+
+/* HERO IMAGE */
+.hero img {
+    width: 100%;
+    height: auto;
+}
+
+/* PUPPY CARDS */
+.puppy-section,
+.more-puppies {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+}
+
+.puppy-card {
+    width: 90%;
+}
+
+.puppy-card img {
+    width: 100%;
+    display: block;
+   
+}
+
+/* MISSING PUPPY BOX */
+/* .missing {
+    display: none;
+ 
+} */
+
+/* TITLE */
+.title {
+    text-align: center;
+    font-size: 28px;
+    margin-top: 10px;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #034b6c;
+    padding: 45px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+
+.footer p {
+    color: white;
+    font-size: 18px;
+}
+
+
+/*            MEDIA QUERY FOR DESKTOP               */
+
+@media (min-width: 768px) {
+
+    /* Three columns for first section */
+    .puppy-section {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .puppy-card {
+        width: 30%;
+    }
+
+    /* Two columns for second section */
+    .more-puppies {
+        flex-direction: row;
+        justify-content: center;
+    }
+   
+
+    .more-puppies .puppy-card {
+        width: 40%;
+    }
+    .missing {
+        display: flex;
+        background: #e70c17;
+        width: clamp(300px, 35vw, 500px);
+        height: clamp(250px, 25vw, 500px);
+        justify-content: center;
+         font-size: clamp(16px, 2vw, 28px);
+        align-items: center;
+        color: #000;
+        
+        font-weight: bold;
+        
+    }
+     /* Larger footer and header spacing */
+
+    .header, .footer {
+        padding: 35px;
+    }
+
+    .title {
+        margin: 20px 0;
+    }
+}
